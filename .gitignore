@@ -1,0 +1,10 @@
+# Datos crudos (descargar de Kaggle, ver README)
+datos/
+
+# Resultados generados por los scripts
+output/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
