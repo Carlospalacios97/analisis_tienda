@@ -13,11 +13,13 @@ Descarga los 9 archivos CSV y colócalos en la carpeta `datos/` (no se versionan
 | Script | Descripción |
 |---|---|
 | `eda_olist.R` | Análisis exploratorio: calidad de datos, pedidos, pagos, productos, entregas, reseñas y geografía. Genera gráficos y tablas en `output/eda/`. |
+| `02_reviews_malas.R` | Causas de las reseñas malas (1-2 estrellas): diagnóstico descriptivo, modelo con datos del pedido (regresión logística + Random Forest), modelo con menciones de los comentarios y ranking de temas. Genera resultados en `output/reviews_malas/` (~7 min). |
 
 ## Ejecución
 
-Requiere R ≥ 4.x con los paquetes `tidyverse`, `lubridate`, `janitor`, `scales` y `corrplot`.
+Requiere R ≥ 4.x con los paquetes `tidyverse`, `lubridate`, `janitor`, `scales`, `corrplot`, `ranger`, `glmnet`, `tidytext` y `stopwords`.
 
 ```bash
 Rscript eda_olist.R
+Rscript 02_reviews_malas.R
 ```
